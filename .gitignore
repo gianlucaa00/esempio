@@ -1,0 +1,15 @@
+# Credenziali - MAI su GitHub
+.env
+config.py
+*.key
+
+# Dati pesanti
+*.csv
+*.parquet
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
