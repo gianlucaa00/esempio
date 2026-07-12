@@ -1,3 +1,5 @@
 print(ciao)
 print(hello)
 print(ci)
+print(acca3)
+print(5)
